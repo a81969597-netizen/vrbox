@@ -1,0 +1,42 @@
+{
+  "name": "VisionBox OS — نظام الواقع الافتراضي والمختلط",
+  "short_name": "VisionBox OS",
+  "description": "تطبيق واقع افتراضي ومختلط (AR/VR) لنظارات VR Box على أندرويد مع تتبّع اليد والمشي وسينما VIP.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1018",
+  "theme_color": "#0b1018",
+  "categories": ["entertainment", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تشغيل وضع النظارة (VR)",
+      "short_name": "وضع VR",
+      "url": "./?mode=vr",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "السينما الافتراضية",
+      "short_name": "السينما",
+      "url": "./?world=cinema&app=cinema",
+      "icons": [{ "src": "./icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
